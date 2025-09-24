@@ -1,0 +1,118 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CH11 • Ask in English (Simplified)</title>
+<style>
+  :root { --bg:#0b1220; --card:#111a2b; --text:#eef4ff; --muted:#9fb3c8; --accent:#7aa2ff; }
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;}
+  .wrap{max-width:900px;margin:0 auto;padding:24px;}
+  h1{font-size:1.6rem;margin:0 0 12px}
+  .subtitle{color:var(--muted);font-size:0.95rem;margin-bottom:20px}
+  details{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:14px 16px;margin:10px 0;box-shadow: 0 1px 0 rgba(0,0,0,.3);}
+  summary{cursor:pointer;font-weight:600;outline:none}
+  .q{font-size:1rem;line-height:1.45}
+  .zh{color:var(--muted);font-size:0.95rem;margin-top:6px}
+  .sec{margin-top:22px}
+  .tag{display:inline-block;background:rgba(122,162,255,.15);color:var(--accent);border:1px solid rgba(122,162,255,.35);padding:2px 8px;border-radius:999px;font-size:12px;margin-left:8px}
+  .footer{color:var(--muted);font-size:0.85rem;margin-top:28px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CH11 • Ask in English<span class="tag">Simplified</span></h1>
+  <div class="subtitle">English prompts with Chinese translation. Use them for practice and discussion.</div>
+<h2 class="sec">11-1 Algorithm Efficiency Analysis</h2>
+
+<details>
+  <summary class="q">Why is 3n² + 5n considered O(n²) instead of O(3n² + 5n)?</summary>
+  <div class="zh">中文：為什麼 3n²+5n 的時間複雜度寫作 O(n²)？</div>
+</details>
+
+<details>
+  <summary class="q">If computers get a million times faster, why are exponential algorithms still impractical?</summary>
+  <div class="zh">中文：即使電腦快一百萬倍，為什麼指數時間演算法仍然不實用？</div>
+</details>
+<h2 class="sec">11-2 Maximum and Minimum</h2>
+
+<details>
+  <summary class="q">Why do both the one-by-one method and the pairwise method need n-1 comparisons to find the maximum?</summary>
+  <div class="zh">中文：為什麼逐一比較法和兩兩比較法找最大值都需要 n-1 次比較？</div>
+</details>
+
+<details>
+  <summary class="q">How can we find both the maximum and minimum using only 3n/2 - 2 comparisons?</summary>
+  <div class="zh">中文：如何用 3n/2 - 2 次比較同時找到最大值與最小值？</div>
+</details>
+<h2 class="sec">11-3 Sorting</h2>
+
+<details>
+  <summary class="q">Why does Insertion Sort perform better than Selection Sort when the data is almost sorted?</summary>
+  <div class="zh">中文：為什麼當資料幾乎有序時，插入排序比選擇排序快？</div>
+</details>
+
+<details>
+  <summary class="q">What is a “stable sorting algorithm,” and which algorithms are stable?</summary>
+  <div class="zh">中文：什麼是「穩定排序」？哪些排序演算法是穩定的？</div>
+</details>
+
+<details>
+  <summary class="q">How does Quick Sort use a pivot to divide the sequence?</summary>
+  <div class="zh">中文：快速排序是如何利用 pivot 把序列分割的？</div>
+</details>
+<h2 class="sec">11-4 Binary Search</h2>
+
+<details>
+  <summary class="q">Why must the array be sorted before applying Binary Search?</summary>
+  <div class="zh">中文：為什麼陣列必須排序後才能用二分搜尋？</div>
+</details>
+
+<details>
+  <summary class="q">Why does Binary Search only need about log₂n comparisons, even for very large arrays?</summary>
+  <div class="zh">中文：為什麼二分搜尋在很大的陣列裡只需要 log₂n 次比較？</div>
+</details>
+
+<details>
+  <summary class="q">How do I avoid off-by-one errors when coding Binary Search (0-based vs 1-based indices)?</summary>
+  <div class="zh">中文：寫二分搜尋程式時，如何避免 off-by-one 錯誤？</div>
+</details>
+<h2 class="sec">11-5 Dynamic Programming</h2>
+
+<details>
+  <summary class="q">Why is recursive Fibonacci inefficient compared to the dynamic programming version?</summary>
+  <div class="zh">中文：為什麼遞迴版本的 Fibonacci 比動態規劃效率差？</div>
+</details>
+
+<details>
+  <summary class="q">What are the three main parts of Dynamic Programming?</summary>
+  <div class="zh">中文：動態規劃的三個主要元素是什麼？</div>
+</details>
+
+<details>
+  <summary class="q">How does traceback work in the Longest Common Subsequence (LCS) problem?</summary>
+  <div class="zh">中文：在 LCS 問題中，traceback 是如何找出最長子序列的？</div>
+</details>
+<h2 class="sec">11-6 Computational Challenges (NP Problems)</h2>
+
+<details>
+  <summary class="q">What is the difference between “P” and “NP”?</summary>
+  <div class="zh">中文：P 和 NP 的差別是什麼？</div>
+</details>
+
+<details>
+  <summary class="q">Why are problems like the Traveling Salesman Problem classified as NP‑Complete?</summary>
+  <div class="zh">中文：為什麼像旅行推銷員問題這樣的問題被分類為 NP-Complete？</div>
+</details>
+
+<details>
+  <summary class="q">Why is it easy to verify a solution to an NP problem but hard to find one?</summary>
+  <div class="zh">中文：為什麼 NP 問題容易驗證解答，但難以找到解答？</div>
+</details>
+
+  <div class="footer">Tip: Try to ask the English questions on your own first, then check the Chinese translation.</div>
+</div>
+</body>
+</html>
